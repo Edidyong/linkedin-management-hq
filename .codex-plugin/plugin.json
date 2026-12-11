@@ -1,0 +1,27 @@
+{
+  "interface": {
+    "capabilities": [],
+    "defaultPrompt": "Help me manage my LinkedIn presence. Use my saved professional positioning and voice, choose the right LinkedIn workflow, and give me a polished draft for approval.",
+    "developerName": "Sabastine Undie",
+    "displayName": "LinkedIn Management HQ",
+    "longDescription": "Twelve draft-only workflows for LinkedIn voice, posts, comments, replies, profile audits, weekly planning, carousels, repurposing, DMs, inbox triage and performance analysis. Tailored to an operations and business leadership brand.",
+    "shortDescription": "Your LinkedIn content team",
+    "category": "Other"
+  },
+  "name": "linkedin-management-hq",
+  "version": "1.0.0",
+  "description": "A 12-workflow LinkedIn operating system for voice-led thought leadership, content planning, engagement drafts, profile improvement and performance reviews.",
+  "author": {
+    "name": "Sabastine Undie",
+    "email": "undiesabastine@gmail.com"
+  },
+  "keywords": [
+    "LinkedIn",
+    "content strategy",
+    "thought leadership",
+    "personal brand"
+  ],
+  "repository": "https://github.com/Edidyong/linkedin-management-hq",
+  "license": "MIT",
+  "skills": "./skills"
+}

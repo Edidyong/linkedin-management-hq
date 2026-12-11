@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "undiesabastine@gmail.com",
+    "name": "Sabastine Undie"
+  },
+  "description": "A 12-workflow LinkedIn operating system for voice-led thought leadership, content planning, engagement drafts, profile improvement and performance reviews.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "defaultPrompt": "Help me manage my LinkedIn presence. Use my saved professional positioning and voice, choose the right LinkedIn workflow, and give me a polished draft for approval.",
+        "developerName": "Sabastine Undie",
+        "displayName": "LinkedIn Management HQ",
+        "longDescription": "Twelve draft-only workflows for LinkedIn voice, posts, comments, replies, profile audits, weekly planning, carousels, repurposing, DMs, inbox triage and performance analysis. Tailored to an operations and business leadership brand.",
+        "shortDescription": "Your LinkedIn content team"
+      }
+    }
+  },
+  "keywords": [
+    "LinkedIn",
+    "content strategy",
+    "thought leadership",
+    "personal brand"
+  ],
+  "license": "MIT",
+  "name": "linkedin-management-hq",
+  "repository": "https://github.com/Edidyong/linkedin-management-hq",
+  "version": "1.0.0"
+}
